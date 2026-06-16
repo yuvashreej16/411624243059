@@ -1,0 +1,42 @@
+<html>
+<head>
+    <title>HTML</title>
+    <style>
+        input{
+            background-color: rgb(210, 198, 239);
+            padding:4x;
+            color:brown;
+
+        }
+        input:hover{
+            background-color: pink;
+        }
+        button{
+            background-color: greenyellow;
+        }
+        button:hover{
+            background-color: blue;
+            color:whitesmoke;
+        }
+    </style>
+</head>
+<body>
+    <!-- <p id="ptag">Yuvashree J</p> -->
+    <input type="number" id="n1"><br>
+    <input type="number" id="n2">
+    <button onclick="calc()">add</button>
+    <h3 id="result"></h3>
+    <script>
+        function calc(){
+            let a=Number(document.getElementById("n1").value);
+            let b=Number(document.getElementById("n2").value);
+            let add=a+b;
+            document.getElementById("result").innerHTML="add"+add;
+
+        }
+    // document.getElementById
+    
+    
+    </script>
+</body>
+</html>
